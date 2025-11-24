@@ -1,0 +1,682 @@
+{
+  "users": [
+    {
+      "id": "1000",
+      "username": "jamesq",
+      "password": "admin123",
+      "firstname": "James",
+      "lastname": "Quijano",
+      "email": "quijanojamesv@gmail.com",
+      "isActive": true,
+      "role": "admin",
+      "department": "IT",
+      "supportTeams": [
+        "IT Support",
+        "Hardware Support",
+        "Software Support"
+      ]
+    },
+    {
+      "id": "1002",
+      "username": "lizac",
+      "password": "staff123",
+      "firstname": "Liza",
+      "lastname": "Cruz",
+      "email": "liza.c@example.com",
+      "isActive": true,
+      "role": "staff",
+      "department": "Finance",
+      "supportTeams": [
+        "Financial Support"
+      ]
+    },
+    {
+      "id": "1003",
+      "username": "benjieg",
+      "password": "user1234",
+      "firstname": "Benjie",
+      "lastname": "Garcia",
+      "email": "benjie.g@example.com",
+      "isActive": true,
+      "role": "staff",
+      "department": "Marketing",
+      "supportTeams": [
+        "Marketing Support"
+      ]
+    },
+    {
+      "id": "1004",
+      "username": "celial",
+      "password": "admin123",
+      "firstname": "Celia",
+      "lastname": "Lim",
+      "email": "celia.l@example.com",
+      "isActive": true,
+      "role": "admin",
+      "department": "Finance",
+      "supportTeams": [
+        "Financial Support",
+        "General Support"
+      ]
+    },
+    {
+      "id": "1006",
+      "username": "analynb",
+      "password": "user123",
+      "firstname": "Analyn",
+      "lastname": "Bautista",
+      "email": "analyn.b@example.com",
+      "isActive": true,
+      "role": "agent",
+      "department": "Human Resources",
+      "supportTeams": [
+        "HR Support",
+        "Employee Onboarding"
+      ]
+    },
+    {
+      "id": "1007",
+      "username": "ricardog",
+      "password": "admin123",
+      "firstname": "Ricardo",
+      "lastname": "Gonzales",
+      "email": "ricardo.g@example.com",
+      "isActive": true,
+      "role": "agent",
+      "department": "IT Support",
+      "supportTeams": [
+        "IT Support",
+        "Network Support",
+        "Hardware Support"
+      ]
+    },
+    {
+      "id": "1008",
+      "username": "michellef",
+      "password": "staff123",
+      "firstname": "Michelle",
+      "lastname": "Fernandez",
+      "email": "michelle.f@example.com",
+      "isActive": false,
+      "role": "agent",
+      "department": "IT Support",
+      "supportTeams": [
+        "General Support",
+        "Network Support"
+      ]
+    },
+    {
+      "id": "1999",
+      "username": "mcea",
+      "password": "super123",
+      "firstname": "Marivic",
+      "lastname": "Enopia",
+      "email": "super.admin@nexdesk.com",
+      "isActive": true,
+      "role": "superadmin",
+      "department": "IT Management",
+      "supportTeams": [
+        "All Departments"
+      ]
+    },
+    {
+      "id": "1757049961388",
+      "username": "civiram.it",
+      "password": "marivic123",
+      "firstname": "Civiram",
+      "lastname": "Ainope",
+      "email": "civiram.it@itdept.nexdesk.com",
+      "isActive": true,
+      "role": "agent",
+      "department": "IT Support",
+      "supportTeams": [
+        "IT Support",
+        "Technical Support"
+      ]
+    },
+    {
+      "id": "1757126742282",
+      "username": "test2",
+      "password": "12345",
+      "firstname": "Test User",
+      "lastname": "Agent",
+      "email": "test2@gmail.com",
+      "isActive": true,
+      "role": "agent",
+      "department": "IT Support",
+      "supportTeams": [
+        "General Support"
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "id": "TKT-001",
+      "title": "No Wi-Fi Connection in Office A",
+      "description": "Users in Office A are unable to connect to the Wi-Fi network. This is impacting productivity.",
+      "priority": "high",
+      "department": "IT Support",
+      "submittedBy": "john.doe@example.com",
+      "submittedDate": "2025-05-14T10:00:00.000Z",
+      "status": "assigned",
+      "assignedTo": "analyn.b@example.com"
+    },
+    {
+      "id": "TKT-002",
+      "title": "Software Installation Request - New Employee",
+      "description": "Request to install necessary software (Microsoft Office Suite, Adobe Reader) on the new employee, Peter Jones's, laptop.",
+      "priority": "low",
+      "department": "Software Support",
+      "submittedBy": "hr.admin@example.com",
+      "submittedDate": "2025-05-14T14:45:00.000Z",
+      "status": "in progress",
+      "assignedTo": "ricardo.g@example.com"
+    },
+    {
+      "id": "TKT-003",
+      "title": "Printer Jamming Frequently - Finance Department",
+      "description": "The main printer in the Finance department keeps jamming multiple times a day, causing delays.",
+      "priority": "medium",
+      "department": "Hardware Support",
+      "submittedBy": "finance.manager@example.com",
+      "submittedDate": "2025-05-15T08:00:00.000Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-004",
+      "title": "Urgent: Server Down - Website Unavailable",
+      "description": "The main company website is currently down and inaccessible to users. This is a critical issue.",
+      "priority": "urgent",
+      "department": "IT Support",
+      "submittedBy": "system.monitor@example.com",
+      "submittedDate": "2025-05-15T07:30:00.000Z",
+      "status": "in progress",
+      "assignedTo": "ricardo.g@example.com"
+    },
+    {
+      "id": "TKT-005",
+      "title": "Password Reset Request - Account Locked",
+      "description": "User Sarah Miller has locked her account and needs a password reset.",
+      "priority": "high",
+      "department": "IT Support",
+      "submittedBy": "sarah.miller@example.com",
+      "submittedDate": "2025-05-13T16:00:00.000Z",
+      "status": "resolved",
+      "assignedTo": "ricardo.g@example.com",
+      "resolvedBy": "ricardo.g@example.com",
+      "resolvedDate": "2025-05-13T17:30:00.000Z",
+      "resolutionDescription": "Successfully reset the user's password and unlocked the account. The new temporary password was sent to the user's registered email address. User confirmed they can now access their account without any issues.",
+      "agentFeedback": "The account lockout was due to multiple failed login attempts. Recommended user to use strong passwords and enable two-factor authentication for enhanced security. User was educated about password security best practices."
+    },
+    {
+      "id": "TKT-006",
+      "title": "Email Delivery Failure - Multiple Users",
+      "description": "Several users in Sales are reporting emails not being sent or received.",
+      "priority": "high",
+      "department": "IT Support",
+      "submittedBy": "sales.manager@example.com",
+      "submittedDate": "2025-05-16T09:15:00.000Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-007",
+      "title": "Laptop Battery Not Charging",
+      "description": "The laptop of Mark Johnson is not charging properly, even when plugged in.",
+      "priority": "medium",
+      "department": "Hardware Support",
+      "submittedBy": "mark.johnson@example.com",
+      "submittedDate": "2025-05-16T10:30:00.000Z",
+      "status": "assigned",
+      "assignedTo": "ricardo.g@example.com"
+    },
+    {
+      "id": "TKT-008",
+      "title": "Access Request to Confidential Files",
+      "description": "Request for access to confidential financial reports for audit purposes.",
+      "priority": "low",
+      "department": "Human Resources",
+      "submittedBy": "audit.team@example.com",
+      "submittedDate": "2025-05-16T12:00:00.000Z",
+      "status": "in progress",
+      "assignedTo": "analyn.b@example.com"
+    },
+    {
+      "id": "TKT-009",
+      "title": "VPN Connection Timeout",
+      "description": "Users are experiencing VPN disconnections frequently during work hours.",
+      "priority": "high",
+      "department": "IT Support",
+      "submittedBy": "network.admin@example.com",
+      "submittedDate": "2025-05-16T13:45:00.000Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-010",
+      "title": "New Software License Purchase Request",
+      "description": "Request to purchase additional licenses for Photoshop and Illustrator.",
+      "priority": "medium",
+      "department": "Software Support",
+      "submittedBy": "design.lead@example.com",
+      "submittedDate": "2025-05-16T15:00:00.000Z",
+      "status": "resolved",
+      "assignedTo": "ricardo.g@example.com",
+      "resolvedBy": "ricardo.g@example.com",
+      "resolvedDate": "2025-05-17T10:00:00.000Z",
+      "resolutionDescription": "Software licenses purchased and delivered to the design team.",
+      "agentFeedback": "Purchase approved and completed successfully."
+    },
+    {
+      "id": "TKT-011",
+      "title": "Office A Air Conditioning Not Working",
+      "description": "Temperature in Office A is too high due to air conditioning malfunction.",
+      "priority": "medium",
+      "department": "Facility Management",
+      "submittedBy": "office.manager@example.com",
+      "submittedDate": "2025-05-16T16:20:00.000Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-012",
+      "title": "Email Configuration Fixed",
+      "description": "User Sarah Miller's email configuration has been successfully updated and is now working properly.",
+      "priority": "high",
+      "department": "IT Support",
+      "submittedBy": "sarah.miller@example.com",
+      "submittedDate": "2025-05-09T14:00:00.000Z",
+      "status": "closed",
+      "assignedTo": "ricardo.g@example.com",
+      "resolvedBy": "ricardo.g@example.com",
+      "resolvedDate": "2025-05-09T16:00:00.000Z",
+      "resolutionDescription": "Email configuration updated successfully.",
+      "agentFeedback": "Issue resolved without complications."
+    },
+    {
+      "id": "TKT-013",
+      "title": "HR System Access Request",
+      "description": "Employee needs access to HR system for viewing payroll information.",
+      "priority": "medium",
+      "department": "Human Resources",
+      "submittedBy": "employee@example.com",
+      "submittedDate": "2025-05-20T09:00:00.000Z",
+      "status": "assigned",
+      "assignedTo": "analyn.b@example.com"
+    },
+    {
+      "id": "TKT-014",
+      "title": "Network Connectivity Issues",
+      "description": "Multiple workstations experiencing intermittent network disconnections.",
+      "priority": "high",
+      "department": "IT Support",
+      "submittedBy": "manager@example.com",
+      "submittedDate": "2025-05-20T10:30:00.000Z",
+      "status": "in progress",
+      "assignedTo": "ricardo.g@example.com"
+    },
+    {
+      "id": "TKT-015",
+      "title": "Employee Onboarding Setup",
+      "description": "New employee needs laptop setup and account creation.",
+      "priority": "medium",
+      "department": "Human Resources",
+      "submittedBy": "hr.manager@example.com",
+      "submittedDate": "2025-05-20T11:00:00.000Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-016",
+      "title": "HR Department Support Request",
+      "description": "General support request for HR department operations.",
+      "priority": "medium",
+      "department": "Human Resources",
+      "submittedBy": "hr.admin@example.com",
+      "submittedDate": "2025-08-31T14:54:27.962Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-017",
+      "title": "Test for HR Department",
+      "description": "Test ticket for HR department workflow validation.",
+      "priority": "medium",
+      "department": "Human Resources",
+      "submittedBy": "benjie.g@example.com",
+      "submittedDate": "2025-08-31T15:12:11.737Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-018",
+      "title": "Printer Hardware Issue",
+      "description": "The office printer requires immediate attention due to hardware malfunction affecting daily operations.",
+      "priority": "urgent",
+      "department": "IT Support",
+      "submittedBy": "benjie.g@example.com",
+      "submittedDate": "2025-09-05T05:23:29.696Z",
+      "status": "resolved",
+      "assignedTo": "civiram.it@itdept.nexdesk.com",
+      "resolvedBy": "civiram.it@itdept.nexdesk.com",
+      "resolvedDate": "2025-09-06T03:08:13.488Z",
+      "resolutionDescription": "Printer hardware issue resolved. Replaced faulty components and performed system diagnostics.",
+      "agentFeedback": "Hardware replacement completed successfully. Printer is fully operational."
+    },
+    {
+      "id": "TKT-019",
+      "title": "Password Reset Request",
+      "description": "User requesting password reset due to login issues.",
+      "priority": "medium",
+      "department": "IT Support",
+      "submittedBy": "benjie.g@example.com",
+      "submittedDate": "2025-09-13T06:41:20.751Z",
+      "status": "open"
+    },
+    {
+      "id": "TKT-020",
+      "title": "File Upload System Testing",
+      "description": "Testing file upload functionality and attachment handling for the ticketing system.",
+      "priority": "medium",
+      "department": "IT Support",
+      "submittedBy": "benjie.g@example.com",
+      "submittedDate": "2025-09-14T05:22:23.216Z",
+      "status": "open",
+      "attachments": [
+        {
+          "id": "temp_1757827343216_0",
+          "name": "HLD_Document.docx",
+          "size": 20201,
+          "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "uploadDate": "2025-09-14T05:22:23.216Z",
+          "url": "/uploads/HLD_Document.docx"
+        }
+      ],
+      "customerContact": {
+        "name": "Benjie Garcia",
+        "email": "benjie.g@example.com",
+        "phone": "+1-555-0123"
+      }
+    }
+  ],
+  "statistics": [
+    {
+      "report1": "Sample Response 1",
+      "id": "72d4"
+    },
+    {
+      "report2": "Sample Response 2",
+      "id": "177d"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "FB-001",
+      "name": "Liam Miller",
+      "email": "liam.miller@example.com",
+      "title": "Exceeded My Expectations – Awesome Experience!",
+      "message": "I had a fantastic experience from start to finish. The team was incredibly professional, friendly, and attentive to my needs. The support provided was exceptional.",
+      "experience": "😊",
+      "date": "2025-01-17",
+      "ticketId": "TKT-001"
+    },
+    {
+      "id": "FB-002",
+      "name": "Larry Hills",
+      "email": "larry.hills@example.com",
+      "title": "Highly Satisfied with the Service!",
+      "message": "Service was quick, staff were polite, and I got the help I needed in no time.",
+      "experience": "😊",
+      "date": "2025-01-18",
+      "ticketId": "TKT-002"
+    },
+    {
+      "id": "FB-003",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "title": "Great Service!",
+      "message": "Really loved the support. The team was responsive and solved my issue quickly.",
+      "experience": "😊",
+      "date": "2025-05-24",
+      "ticketId": "TKT-005"
+    },
+    {
+      "id": "FB-004",
+      "name": "Benjie Garcia",
+      "email": "benjie.g@example.com",
+      "title": "Excellent Support Team!",
+      "message": "The support team was very helpful in resolving my account access issue. Everything works perfectly now!",
+      "experience": "�",
+      "date": "2025-08-31",
+      "ticketId": "TKT-018"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2",
+      "category": "Introduction to I.T",
+      "title": "Basics of Computer Hardware and Software",
+      "author": "Alex Rivera",
+      "content": "A computer system is made up of two main elements: hardware and software. Understanding both is important for anyone interested in technology.\n\nComputer hardware refers to the physical parts of a computer system. This includes:\n• Central Processing Unit (CPU) – the brain of the computer that processes instructions.\n• Random Access Memory (RAM) – temporary memory used to run programs quickly.\n• Hard Drive (HDD) or Solid-State Drive (SSD) – where files and programs are stored.\n• Motherboard – the main circuit board connecting all components.\n• Input Devices – like keyboards, mice, and scanners.\n• Output Devices – like monitors, printers, and speakers.\n\nSoftware, on the other hand, is a set of instructions that tells the hardware what to do. Software can be divided into two types:\n• System software – like operating systems (Windows, macOS, Linux) that manage hardware and allow other programs to run.\n• Application software – like Microsoft Word, web browsers, or games that let users perform specific tasks.\n\nWithout software, hardware is useless. And without hardware, software has nothing to run on. Both work together to make computers useful tools in business, education, and personal life.",
+      "status": "Pending Review"
+    },
+    {
+      "id": "3",
+      "category": "Introduction to I.T",
+      "title": "Understanding Operating Systems",
+      "author": "Alex Rivera",
+      "content": "An Operating System (OS) is essential software that acts as a bridge between the user, applications, and the computer hardware. It controls the system’s memory, processes, devices, and software.\n\nSome of the most common operating systems include:\n• Microsoft Windows – widely used in homes and offices.\n• macOS – used on Apple’s desktop and laptop computers.\n• Linux – popular in servers and tech environments.\n• Android and iOS – used in mobile phones and tablets.\n\nThe OS performs several important functions:\n• Manages hardware resources, like the CPU, memory, and storage.\n• Provides a user interface, such as a desktop or command line.\n• Handles system security, including user permissions and virus protection.\n• Manages files, allowing users to create, delete, and organize data.\n• Runs applications, ensuring software can access needed resources.\n\nWithout an operating system, you would not be able to use your computer. It plays a central role in everything from browsing the internet to playing music or writing a report.",
+      "status": "On Track"
+    },
+    {
+      "id": "4",
+      "category": "Introduction to I.T",
+      "title": "Introduction to Networking",
+      "author": "Olivia Brown",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "5",
+      "category": "Introduction to I.T",
+      "title": "IT Career Paths and Specializations",
+      "author": "John Doe",
+      "status": "Delayed",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "6",
+      "category": "Coding & Dev",
+      "title": "Intro to Programming",
+      "author": "Jane Smith",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "7",
+      "category": "Coding & Dev",
+      "title": "Software Dev Tips",
+      "author": "Alex Rivera",
+      "status": "Delayed",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "8",
+      "category": "Coding & Dev",
+      "title": "Git & GitHub Basics",
+      "author": "John Doe",
+      "status": "Delayed",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "9",
+      "category": "Coding & Dev",
+      "title": "Debugging Code",
+      "author": "Olivia Brown",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "10",
+      "category": "Coding & Dev",
+      "title": "APIs Explained",
+      "author": "Jacob Lee",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "11",
+      "category": "Cybersecurity",
+      "title": "What is Cybersecurity?",
+      "author": "Emily Davis",
+      "status": "Pending Review",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "12",
+      "category": "Cybersecurity",
+      "title": "Ethical Hacking 101",
+      "author": "John Doe",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "13",
+      "category": "Cybersecurity",
+      "title": "Firewalls & Security",
+      "author": "John Doe",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "14",
+      "category": "Cybersecurity",
+      "title": "Protecting Accounts",
+      "author": "Jane Smith",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "15",
+      "category": "Cybersecurity",
+      "title": "Common Cyber Threats",
+      "author": "Olivia Brown",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "16",
+      "category": "Databases",
+      "title": "SQL Basics",
+      "author": "Jacob Lee",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "17",
+      "category": "Databases",
+      "title": "Database Design",
+      "author": "Emily Davis",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "18",
+      "category": "Databases",
+      "title": "Writing SQL Queries",
+      "author": "Jane Smith",
+      "status": "Pending Review",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "19",
+      "category": "Databases",
+      "title": "SQL vs. NoSQL",
+      "author": "Michael Chen",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "20",
+      "category": "Databases",
+      "title": "Database Security",
+      "author": "John Doe",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "21",
+      "category": "Cloud & DevOps",
+      "title": "Cloud Basics",
+      "author": "Michael Chen",
+      "status": "Delayed",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "22",
+      "category": "Cloud & DevOps",
+      "title": "What is DevOps?",
+      "author": "John Doe",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "23",
+      "category": "Cloud & DevOps",
+      "title": "Virtualization 101",
+      "author": "Alex Rivera",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "24",
+      "category": "Cloud & DevOps",
+      "title": "CI/CD Explained",
+      "author": "Olivia Brown",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "25",
+      "category": "Cloud & DevOps",
+      "title": "Cloud Security",
+      "author": "Jane Smith",
+      "status": "Pending Review",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "26",
+      "category": "Networking",
+      "title": "What is networking?",
+      "author": "Jacob Lee",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "27",
+      "category": "Networking",
+      "title": "IP addresses & DNS basics",
+      "author": "Emily Davis",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "28",
+      "category": "Networking",
+      "title": "LAN vs. WAN",
+      "author": "Samantha Cruz",
+      "status": "On Track",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "29",
+      "category": "Networking",
+      "title": "How Wi-Fi works",
+      "author": "Michael Chen",
+      "status": "Delayed",
+      "content": "This article provides an overview of the topic. It includes key concepts, practical applications, and helpful examples. Understanding this material is important for both technical and non-technical audiences."
+    },
+    {
+      "id": "30",
+      "category": "Introduction to I.T",
+      "title": "Big Data Fundamentals",
+      "author": "James Quijano",
+      "status": "On Track",
+      "content": "Big Data refers to extremely large datasets that require specialized tools and techniques to process, analyze, and extract meaningful insights. This article covers the fundamentals of Big Data technologies, including storage solutions, processing frameworks, and analytics platforms used in modern organizations."
+    }
+  ]
+}
